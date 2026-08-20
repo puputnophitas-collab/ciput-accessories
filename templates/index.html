@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ciput Accessories</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="{{ url_for('static', filename='style.css') }}" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+<div class="container">
+<h2 class="logo">
+  <span class="ciput">Ciput</span>
+  <span class="accessories">Accessories</span>
+  <span class="heart">♥</span>
+</h2>
+
+<div class="nav-menu">
+<a class="active" href="/">Home</a>
+<a href="/shop">Shop</a>
+<a href="/custom">Custom Order</a>
+<a href="/about">About Us</a>
+<a href="/contact">Contact</a>
+</div>
+</nav>
+
+
+<!-- HERO -->
+<section class="hero text-center">
+<div class="hero-text">
+  <p class="subtitle">HANDMADE ACCESSORIES</p>
+
+  <h1 class="main-title">
+    Made With Love <br>
+    <span class="second-line">Just For You <span class="heart-soft">♥</span></span>
+  </h1>
+
+  <p class="desc">
+    Gelang, Strap Phone, Cincin, dan aksesoris lucu <br>
+    <span class="desc2">lainnya yang bisa bikin hari-harimu lebih manis ✨</span>
+  </p>
+
+</div>
+<a href="/shop" class="btn-main">Shop Now</a>
+<a href="/custom" class="btn-main">Custom Order</a>
+</section>
+
+
+<!-- PRODUCTS -->
+<section class="container py-5">
+<h2 class="best-title mb-4">✨Best Seller</h2>
+
+<div class="row">
+
+{% for item in products %}
+<div class="col-md-3">
+<div class="card product-card">
+
+<img src="{{ url_for('static', filename=item.img) }}">
+
+<div class="card-body text-center">
+<h5>{{item.name}}</h5>
+<p>Rp {{item.price}}</p>
+<a href="https://wa.me/62881036872493?text=Halo%20Ciput%20Accessories%20%F0%9F%92%96%0ASaya%20ingin%20order%20{{ item.name }}%20seharga%20Rp%20{{ item.price }}." 
+target="_blank"
+class="btn-order">
+Order
+</a>
+</div>
+
+</div>
+</div>
+{% endfor %}
+
+</div>
+</section>
+
+
+<!-- CATEGORY -->
+<section class="category text-center">
+<h2>Shop By Category</h2>
+
+<div class="cat-box">
+<span>💗 Gelang</span>
+<span>📱 Strap</span>
+<span>💍 Rings</span>
+<span>🎀 Custom</span>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+Made with love by Ciput Accessories ✨
+</footer>
+
+</body>
+</html>

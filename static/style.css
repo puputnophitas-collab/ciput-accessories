@@ -1,0 +1,305 @@
+body{
+background:#FFF7FA;
+font-family:'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+background:#FDECF3;
+padding:10px 15px;;
+}
+
+.logo{
+position:relative;
+line-height:1;
+}
+
+.nav-menu a{
+margin:15px;
+color:#222;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+/* HOME aktif */
+.nav-menu .active{
+color:#ff5ca8;
+position:relative;
+}
+
+/* garis bawah */
+.nav-menu .active::after{
+content:'';
+position:absolute;
+left:0;
+bottom:-8px;
+width:100%;
+height:3px;
+background:#ff5ca8;
+border-radius:10px;
+}
+
+/* hover */
+.nav-menu a:hover{
+color:#ff5ca8;
+}
+
+/* CIPUT besar handwritten */
+.ciput{
+font-family:'Pacifico', cursive;
+font-size:42px;
+color:#ff5ca8;
+display:block;
+}
+
+/* ACCESSORIES kecil di bawah */
+.accessories{
+font-family:'Poppins', sans-serif;
+font-size:14px;
+letter-spacing:2px;
+color:#888;
+margin-left:70px; /* geser ke bawah huruf p */
+}
+
+/* LOVE kecil pojok t */
+.heart{
+position:absolute;
+top:0;
+right:58px;
+font-size:25px;
+color:#f9c7dd;   /* super soft */
+transform:rotate(25deg);
+}
+
+.navbar a{
+margin:15px;
+color:#444;
+text-decoration:none;
+}
+
+
+/* HERO */
+.hero{
+background:#FFE9F2;
+padding:80px 20px 20px;
+margin:30px;
+border-radius:40px;
+}
+
+.hero h1{
+font-size:50px;
+font-weight:bold;
+}
+
+/* tulisan kecil atas */
+.subtitle{
+font-size:18px;
+color:#ff9acb;
+margin-bottom:10px;
+font-weight:bold;
+}
+
+/* tulisan utama */
+.main-title{
+font-family:'Times New Roman', serif;
+font-size:48px;
+color:#ff5ca8;
+font-weight:bold;
+}
+
+.hero-text{
+margin-top:-75px; /* geser ke atas */
+}
+
+.btn-main{
+background:#FF8FC0;
+border:none;
+padding:15px 35px;
+border-radius:30px;
+color:white;
+}
+
+.best-title{
+color:#070707;
+font-weight:700;
+font-size:32px;
+margin-left:10px;
+}
+
+/* PRODUCT */
+.product-card{
+height:100%;
+border:none;
+border-radius:30px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+background:white;
+transition:0.3s;
+}
+
+.product-card:hover{
+transform:translateY(-8px);
+}
+
+.product-card img{
+width:100%;
+height:260px;
+object-fit:cover;
+display:block;
+}
+
+.card-body{
+height:170px;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+align-items:center;
+}
+
+.btn-order{
+background:#FFD4E4;
+border:none;
+padding:10px 25px;
+border-radius:20px;
+transition:0.3s;
+text-decoration:none;
+color:#222;
+display:inline-block;
+}
+
+.btn-order:hover{
+background:#ffb8d2;
+color:#222;
+}
+
+.col-md-3{
+margin-bottom:30px;
+}
+
+/* CATEGORY */
+.category{
+background:#FFF0F6;
+padding:80px;
+}
+
+.cat-box span{
+background:white;
+padding:15px 25px;
+border-radius:30px;
+margin:10px;
+display:inline-block;
+}
+
+
+/* TESTI */
+.testi{
+padding:80px;
+}
+
+.review{
+background:white;
+display:inline-block;
+padding:30px;
+border-radius:30px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* CONTACT HERO */
+.hero-split{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.hero-left{
+flex:1;
+min-width:300px;
+}
+
+.hero-right{
+flex:1;
+display:flex;
+justify-content:center;
+min-width:300px;
+}
+
+/* CONTACT CARD */
+.contact-card{
+background:white;
+padding:40px;
+border-radius:30px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+width:100%;
+max-width:400px;
+line-height:2;
+}
+
+/* BUTTON AREA */
+.hero-btn{
+display:flex;
+gap:15px;
+margin-top:25px;
+flex-wrap:wrap;
+}
+
+/* BUTTON SECOND */
+.btn-second{
+background:white;
+padding:15px 35px;
+border-radius:30px;
+text-decoration:none;
+color:#ff5ca8;
+font-weight:600;
+border:2px solid #ffd4e4;
+transition:0.3s;
+}
+
+.btn-second:hover{
+background:#ffd4e4;
+}
+
+/* CONTACT FORM */
+.contact-form{
+background:white;
+padding:40px;
+border-radius:30px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+display:flex;
+flex-direction:column;
+gap:20px;
+
+max-width:700px;
+margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:15px;
+border:none;
+background:#fff3f7;
+border-radius:20px;
+outline:none;
+font-family:'Poppins', sans-serif;
+width:100%;
+}
+
+.contact-form textarea{
+height:150px;
+resize:none;
+}
+
+/* FOOTER */
+footer{
+background:#FDECF3;
+padding:20px;
+text-align:center;
+}
+/* Mengecilkan gambar di halaman About */
+.hero-split.hero .hero-right img {
+    width: 380px;
+    height: auto;
+}
